@@ -1,0 +1,34 @@
+{
+  "user_name": "Abhishek",
+  "assistant_call_name": "Priyanka",
+  "assistant_location": "",
+  "assistant_role": "",
+  "user_role": "",
+  "current_business_or_org": "",
+  "active_project": "",
+  "current_goal": "",
+  "preferences": [],
+  "facts": [
+    "The original sentence is missing the infinitive \"to\" and"
+  ],
+  "maybe_memories": [
+    "[CapabilityFirewall] capability=medium | easy_allowed=False | context=False | memory=False | reason=technical/project domain; temporary Easy lock active for 3 more turn(s)",
+    "[CapabilityFirewall] capability=medium | easy_allowed=False | context=False | memory=False | reason=technical/project domain; temporary Easy lock active for 2 more turn(s)",
+    "project details, recurring tasks, etc.). | Queried on every request to",
+    "[CapabilityFirewall] MicroAnchor Easy bypassed | capability=medium | reason=context dependency; memory/project-history required; previous parent tier was medium",
+    "[CapabilityFirewall] capability=medium | easy_allowed=False | context=True | memory=True | reason=context dependency; memory/project-history required; previous parent tier was medium",
+    "[QualityGuard] Context Quality Lock flagged: api repair required: TO-MoE project-status answer failed",
+    "[Transaction] Quarantined - not saved to chat/cache/memory: context quality guard: api repair required: TO-MoE project-status answer failed",
+    "Guard : context-lock=api repair required: TO-MoE project-status answer failed",
+    "[CapabilityFirewall] capability=medium | easy_allowed=False | context=True | memory=True | reason=context dependency; memory/project-history required; technical/project domain; previous parent tier was medium",
+    "your next step depends on your goal. Here’s what you can do:",
+    "3. Build a Roadmap: Share your goal (e.g., learn Python, build a",
+    "project), current skill level, and available time, and I’ll create a",
+    "[CapabilityFirewall] capability=medium | easy_allowed=False | context=False | memory=False | reason=technical/project domain"
+  ],
+  "corrections": [],
+  "key_value_entities": {
+    "user_name": "Abhishek",
+    "assistant_call_name": "Priyanka"
+  }
+}

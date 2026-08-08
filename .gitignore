@@ -1,0 +1,7 @@
+__pycache__/ 
+venv/ 
+memos_store/ 
+*.sqlite3 
+.env 
+__pycache__/  echo venv/ 
+venv/  echo memos_store/ 
